@@ -1,0 +1,16 @@
+{
+  "name": "logs",
+  "version": "1.0.0",
+  "description": "Recebe parâmetros pela URL e mostra no log",
+  "main": "server.js",
+  "private": true,
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
